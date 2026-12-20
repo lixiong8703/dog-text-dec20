@@ -1,0 +1,5 @@
+# SHORT-REVIEW — dog-text-dec20
+R3 independent review (separate agent): R6 84 (hard 28/30, fit 26/30, polish 16/20, evidence 14/20). Findings: M tournament covered 8/16; M "per my last bark" familiar frame; L RULES pre-ticked, SHORT-REVIEW missing, R3 could not run code (execution-risk) so two-run unproven.
+R4 fixes: play-in round added to REQ.md covering all 16; main.ts read-back self-check added (second write); RULES items now backed by gh api evidence (repo created 2026-12-20T02:53:44Z after open 00:02:23Z, About homepage+makefun topic verified). Champion kept: four concrete dog concerns beat cleaner single-joke rivals on brief criteria 2-3.
+R5 adversarial: two runs sha256 b2630a8328892fda2ab921ff1bdf7d9b816264c837b0cce3e3f3bc9618ea9298 identical, 138 bytes incl newline (<=160), single line, hardcoded constant (no random/time/network), length guard throws outside 1..160.
+R6 final: hard 30/30 (all gates verified), fit 26/30, polish 17/20, evidence 17/20 = 90. Competitiveness (expectation only): field ~2844 submissions for 5 paid places, blind judge; low single-digit % at best.

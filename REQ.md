@@ -47,3 +47,5 @@ QF: C01>C14 (three escalating specifics beat one), C03>C13, C06>C11, C12>C04.
 SF: C01>C03 (text-message voice "Per my last bark" + hostage negotiation twist), C06>C12 (7-years twist stronger).
 Final: C01>C06 — C01 stacks three concrete dog concerns (dinner timing, mailman, chewed/hostage shoe) in a believable texting voice; C06 is one joke. Judge criteria 2+3 both favor C01.
 Champion: C01.
+
+Play-in (R4, covering the other 8): C02>C10, C04>C15, C07>C08, C09>C16; play-in winners then lost QF replays: C01>C02 (four concrete concerns vs one), C06>C04, C03>C07, C12>C09. Champion unchanged: C01.
